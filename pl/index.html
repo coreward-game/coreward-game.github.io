@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="pl" class="static" data-lang="pl" data-root="../" data-page="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Coreward: Planet Factory | Do samodzielnego montażu</title>
+<meta name="description" content="Złóż z planów wiertnicę, piec hutniczy i konstruktor, część po części, i idź za jednym kamieniem. Coreward: Planet Factory, gra 3D o fabryce na iPhone'a i Maca.">
+<link rel="canonical" href="https://coreward-game.github.io/pl/">
+<link rel="alternate" hreflang="en" href="https://coreward-game.github.io/">
+<link rel="alternate" hreflang="de" href="https://coreward-game.github.io/de/">
+<link rel="alternate" hreflang="es-419" href="https://coreward-game.github.io/es-419/">
+<link rel="alternate" hreflang="fr" href="https://coreward-game.github.io/fr/">
+<link rel="alternate" hreflang="it" href="https://coreward-game.github.io/it/">
+<link rel="alternate" hreflang="ja" href="https://coreward-game.github.io/ja/">
+<link rel="alternate" hreflang="ko" href="https://coreward-game.github.io/ko/">
+<link rel="alternate" hreflang="pl" href="https://coreward-game.github.io/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://coreward-game.github.io/pt-br/">
+<link rel="alternate" hreflang="ru" href="https://coreward-game.github.io/ru/">
+<link rel="alternate" hreflang="tr" href="https://coreward-game.github.io/tr/">
+<link rel="alternate" hreflang="zh-Hans" href="https://coreward-game.github.io/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://coreward-game.github.io/zh-hant/">
+<link rel="alternate" hreflang="x-default" href="https://coreward-game.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coreward: Planet Factory">
+<meta property="og:title" content="Jedna martwa planeta. Do samodzielnego montażu.">
+<meta property="og:description" content="Trzy maszyny, trzy plany, jeden kamień. Do złożenia jednym kciukiem. Z Coreward: Planet Factory, gry 3D o budowaniu fabryki na iPhone'a i Maca.">
+<meta property="og:url" content="https://coreward-game.github.io/pl/">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:image" content="https://coreward-game.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#06142b">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<script>document.documentElement.classList.remove('static');</script>
+<script src="../assets/lang.js"></script>
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Coreward: Planet Factory",
+  "description": "Gra 3D o budowaniu fabryki i przywracaniu do życia martwej planety.",
+  "inLanguage": "pl",
+  "url": "https://coreward-game.github.io/pl/",
+  "image": "https://coreward-game.github.io/assets/og.jpg",
+  "genre": ["Simulation", "Strategy"],
+  "gamePlatform": ["iOS", "iPadOS", "macOS"],
+  "operatingSystem": "iOS 15.0 or later, iPadOS 15.0 or later, macOS 12.0 or later",
+  "applicationCategory": "Game",
+  "datePublished": "2026-12-01",
+  "softwareVersion": "1.0.3",
+  "contentRating": "4+",
+  "author": { "@type": "Organization", "name": "Coreward" },
+  "installUrl": "https://apps.apple.com/us/app/id6831380137?pt=129521315&ct=home"
+ }
+]
+</script>
+<!-- Google Analytics (account Coreward, stream "Coreward site"). EU/EEA, UK and Switzerland: consent denied by default, so no cookies, cookieless pings only. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TCXND30THB"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
+gtag('consent','default',{analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});
+gtag('set','ads_data_redaction',true);gtag('js',new Date());gtag('config','G-TCXND30THB',{allow_google_signals:false});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="apps.apple.com"]');if(!a)return;var ct='';try{ct=new URL(a.href).searchParams.get('ct')||'';}catch(_){}
+gtag('event','store_click',{ct:ct,lang:document.documentElement.lang,page:location.pathname,transport_type:'beacon'});},true);</script>
+  <script type="module" crossorigin src="../assets/main-CQ4sF_Wl.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/main-7gz1p3r-.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="poster" aria-hidden="true">Rozwijanie arkusza 1</div>
+<div id="marks" aria-hidden="true"></div>
+
+<header class="bar">
+  <a class="brand" href="#top" aria-label="Coreward Planet Rescue Co.">
+    <img src="../assets/icon-192.webp" width="28" height="28" alt="">
+    <span>Coreward <b>Planet Rescue Co.</b></span>
+  </a>
+  <nav>
+    <a class="barlink" href="#support">Wsparcie</a>
+    <details class="lang"><summary aria-label="Język"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>PL</span></summary><ul><li><a href="../" lang="en" hreflang="en" data-lang="en">English</a></li><li><a href="../de/" lang="de" hreflang="de" data-lang="de">Deutsch</a></li><li><a href="../es-419/" lang="es-419" hreflang="es-419" data-lang="es-419">Español (Latinoamérica)</a></li><li><a href="../fr/" lang="fr" hreflang="fr" data-lang="fr">Français</a></li><li><a href="../it/" lang="it" hreflang="it" data-lang="it">Italiano</a></li><li><a href="../ja/" lang="ja" hreflang="ja" data-lang="ja">日本語</a></li><li><a href="../ko/" lang="ko" hreflang="ko" data-lang="ko">한국어</a></li><li><a href="../pl/" lang="pl" hreflang="pl" data-lang="pl" aria-current="true">Polski</a></li><li><a href="../pt-br/" lang="pt-BR" hreflang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="../ru/" lang="ru" hreflang="ru" data-lang="ru">Русский</a></li><li><a href="../tr/" lang="tr" hreflang="tr" data-lang="tr">Türkçe</a></li><li><a href="../zh-hans/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="../zh-hant/" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details>
+    <button id="snd" type="button" aria-pressed="false" aria-label="Dźwięk">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="w" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="x" d="M16 9.5l5 5m0-5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <a class="get" href="https://apps.apple.com/us/app/id6831380137?pt=129521315&ct=home">Gra</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="act" id="act-build" style="--len:520">
+  <div class="hero">
+    <p class="eyebrow">Zlecenie 001 <i></i> Arkusz 1 z 3 <i class="wide"></i> <span class="wide">Wiertnica, poziom 3</span></p>
+    <h1>Jedna martwa planeta.<br>Do samodzielnego montażu.</h1>
+    <p class="lede"><span class="wide">Uruchamiamy na nowo planety, które przestały działać. </span>Krok pierwszy: wiertnica. Przychodzi w jedenastu częściach.</p>
+    <div class="herofoot">
+      <p class="scrollcue"><span class="chev" aria-hidden="true"><i></i><i></i><i></i></span><span class="t">Przewiń, by ją złożyć<em>Przeciągnij w bok, by ją obrócić</em></span></p>
+      <p class="what">Podręcznik polowy do <a href="https://apps.apple.com/us/app/id6831380137?pt=129521315&ct=home">Coreward: Planet Factory</a>, gry 3D o budowaniu fabryki na iPhone'a i Maca. <span class="mini"><a href="#support">Wsparcie</a> <a href="privacy.html">Prywatność</a></span></p>
+    </div>
+  </div>
+</section>
+
+<section class="act" id="act-dig" style="--len:340"></section>
+<section class="act" id="act-ore" style="--len:300"></section>
+<section class="act" id="act-smelter" style="--len:300"></section>
+<section class="act" id="act-ingot" style="--len:180"></section>
+<section class="act" id="act-press" style="--len:300"></section>
+<section class="act" id="act-deliver" style="--len:460"></section>
+
+<div class="dock" id="dock">
+  <div class="caption" id="cap-build">
+    <img class="fig" loading="lazy" src="../fig-extractor.webp" width="900" height="648" alt="Zbudowana wiertnica: wieża z trzema lampami na koronie, stojąca na własnym planie">
+    <p class="count">Arkusz 1 <i></i> część <b data-n>01</b> z 11</p>
+    <ol class="parts">
+      <li class="cue" data-k="p0"><h3>Fundament</h3><p>Wylany wokół dziury. Dziura to sedno sprawy.</p></li>
+      <li class="cue" data-k="p1"><h3>Cokół</h3><p>Pasy ostrzegawcze, żeby planeta wiedziała, że nie żartujemy.</p></li>
+      <li class="cue" data-k="p2"><h3>Nogi, komplet 4 szt.</h3><p>Każda ma nośność 40 ton. Sprawdzono na jednej.</p></li>
+      <li class="cue" data-k="p3"><h3>Pomost wiertniczy</h3><p>Trzy lampy robocze. Kto wierci po ciemku, ten wszystko znajduje za późno.</p></li>
+      <li class="cue" data-k="p4"><h3>Świdry bliźniacze</h3><p>Kręcą się w przeciwne strony. Rudy nikt o zdanie nie pyta.</p></li>
+      <li class="cue" data-k="p5"><h3>Rama wieży</h3><p>Dziewięć metrów kratownicy. Mosiężne tuleje to standard w modelu poziomu 3. I w niczym innym, na co nas stać.</p></li>
+      <li class="cue" data-k="p6"><h3>Kolumna wyciągu</h3><p>Wchodzi od góry. Dwa razy mierz, raz opuszczaj.</p></li>
+      <li class="cue" data-k="p7"><h3>Korona</h3><p>Trzy lampy, po jednej na poziom. Nie trzeba się kłócić, który to model.</p></li>
+      <li class="cue" data-k="p8"><h3>Separator</h3><p>Dwa zbiorniki. Jeden na rudę, drugi na wszystko, co rudą jednak nie było.</p></li>
+      <li class="cue" data-k="p9"><h3>Rury, zsyp, poręcze</h3><p>Poręcze są dla inspektora. Nikt inny tam nie wchodzi.</p></li>
+      <li class="cue" data-k="p10"><h3>Port wyjściowy</h3><p>Tędy wychodzi ruda. Co dalej, to już zmartwienie arkusza 2.</p></li>
+    </ol>
+    <div class="cue good" data-k="done"><h3>Arkusz 1: zbudowano</h3><p>Lampy świecą, świdry się kręcą. Najbardziej zdziwiony jest dział konstrukcyjny.</p></div>
+  </div>
+
+  <div class="caption" id="cap-dig">
+    <img class="fig" loading="lazy" src="../fig-section.webp" width="900" height="648" alt="Przekrój A-A: bliźniacze świdry ślimakowe wiercą przez niskopoligonalne warstwy skał">
+    <p class="count">Przekrój A-A <i></i> głębokość <b data-n>0</b> m</p>
+    <div class="cue" data-from="0"><h3>A teraz zajrzyj pod papier</h3><p>Przewijaj dalej. Wierci dokładnie tak szybko, jak twój kciuk.</p></div>
+    <div class="cue" data-from="0.2"><h3>Popiół</h3><p>Ta planeta jest wyłączona od dłuższego czasu. To jest kurz na półce.</p></div>
+    <div class="cue" data-from="0.32"><h3>Bazalt</h3><p>Twardy, szary i wszystko bierze do siebie. Świdry mają na niego atest. Przeważnie.</p></div>
+    <div class="cue" data-from="0.42"><h3>Warstwa rdzy</h3><p>Kiedyś żelazo. Potem poznało pogodę.</p></div>
+    <div class="cue" data-from="0.5"><h3>Znowu bazalt</h3><p>Geolodzy upierają się, że ten fioletowy to coś innego. Wiercimy tak samo.</p></div>
+    <div class="cue good" data-from="0.72"><h3>Ruda żelaza</h3><p>Rdzawa, ciężka i dokładnie tam, gdzie wskazały pomiary. Zawsze musi być ten pierwszy raz.</p></div>
+  </div>
+
+  <div class="caption" id="cap-ore">
+    <p class="count">Droga rudy</p>
+    <div class="cue" data-from="0"><h3>Za tym kamieniem</h3><p>W górę po bliźniaczych świdrach. Pięćdziesiąt metrów, schodów brak.</p></div>
+    <div class="cue" data-from="0.27"><h3>Przez pomost i w dół zsypem</h3><p>Tę część grawitacja robi za darmo. Fakturę i tak wystawiamy.</p></div>
+    <div class="cue" data-from="0.52"><h3>Na taśmę</h3><p>Taśma powstaje tuż przed kamieniem. Dział planowania nazywa to „just in time”.</p></div>
+    <div class="cue" data-from="0.84"><h3>Następny przystanek: arkusz 2</h3><p>Kamień dotarł. Piec hutniczy nie.</p></div>
+  </div>
+
+  <div class="caption" id="cap-smelter">
+    <img class="fig" loading="lazy" src="../fig-smelter.webp" width="900" height="648" alt="Rozpalony piec hutniczy: palenisko pod ceglanym dachem, z żarzącą się paszczą, ruda dojeżdża taśmą">
+    <p class="count">Arkusz 2 <i></i> zamontowano <b data-n>0</b> z 7</p>
+    <div class="cue" data-k="intro"><h3>Piec hutniczy w płaskiej paczce</h3><p>Dotknij części, żeby ją przykręcić. Najpierw rzeczy ciężkie. Ruda czeka, więc bez presji.</p></div>
+    <ol class="parts">
+      <li class="cue" data-k="base"><h3>Płyta paleniska</h3><p>Stoi na niej cała reszta. Bycie pod spodem wychodzi jej znakomicie.</p></li>
+      <li class="cue" data-k="body"><h3>Korpus pieca</h3><p>Z zewnątrz łupek, w środku ogień, z przodu paszcza. Nie karmić z ręki.</p></li>
+      <li class="cue" data-k="bin"><h3>Zasobnik rudy i tłok</h3><p>Zasobnik trzyma rudę. Tłok tłumaczy rudzie, dokąd idzie.</p></li>
+      <li class="cue" data-k="hood"><h3>Okap</h3><p>Ceglany dach. Ciepło zostaje w środku, a pogoda ze swoim zdaniem na zewnątrz.</p></li>
+      <li class="cue" data-k="chimney"><h3>Komin i rury</h3><p>To, co leci w górę, to już nie nasz dział.</p></li>
+      <li class="cue" data-k="portin"><h3>Port wejściowy</h3><p>Tędy wchodzi ruda. Montuje się go po tej stronie, w którą celuje taśma.</p></li>
+      <li class="cue" data-k="portout"><h3>Port wyjściowy</h3><p>Tędy wychodzą sztabki. Mylenie jednego z drugim to znany problem.</p></li>
+    </ol>
+    <div class="cue bad" data-k="nope"><h3>Jeszcze nie</h3><p>Ta część potrzebuje czegoś pod spodem. Grawitacja nie uznaje tu wyjątków.</p></div>
+    <div class="cue" data-k="auto"><h3>Dobrze, zrobimy to sami</h3><p>Włączono automontaż. Widzieliśmy, że przewijasz.</p></div>
+    <div class="cue good" data-k="done"><h3>Arkusz 2: rozpalono</h3><p>Wchodzi ruda, 1100 stopni perswazji, wychodzą sztabki.</p></div>
+    <button class="skip" type="button" id="skip-smelter">Zróbcie to sami</button>
+  </div>
+
+  <div class="caption" id="cap-ingot">
+    <p class="count">Droga sztabki</p>
+    <div class="cue" data-from="0"><h3>Jedna sztabka, wciąż się żarzy</h3><p>Ostygnie po drodze. Uprasza się o nielizanie sztabki.</p></div>
+    <div class="cue" data-from="0.7"><h3>Następny przystanek: arkusz 3</h3><p>Prasa. Ta głośna.</p></div>
+  </div>
+
+  <div class="caption" id="cap-press">
+    <img class="fig" loading="lazy" src="../fig-press.webp" width="900" height="648" alt="Zbudowany konstruktor: prasa bramowa nad stołem matrycy">
+    <p class="count">Arkusz 3 <i></i> wtłoczono <b data-n>0</b> z 9</p>
+    <div class="cue" data-k="intro"><h3>Konstruktor do samodzielnego tłoczenia</h3><p>Części wiszą nad obrysem. Uderz w przycisk, a następna zjedzie na miejsce. Mocno.</p></div>
+    <ol class="parts">
+      <li class="cue" data-k="slab"><h3>Płyta podstawy</h3><p>Przyjmie każde uderzenie, jakie ta maszyna kiedykolwiek zada. Począwszy od teraz.</p></li>
+      <li class="cue" data-k="hull"><h3>Korpus i osłony</h3><p>Trzymają palce z dala od rolek. Palce składały skargi.</p></li>
+      <li class="cue" data-k="table"><h3>Stół matrycy i rolki</h3><p>Sztabka leży tu i rozmyśla o tym, co ją czeka.</p></li>
+      <li class="cue" data-k="frames"><h3>Ramy boczne</h3><p>Dwie, bo jedna rama nazywa się słup.</p></li>
+      <li class="cue" data-k="bridge"><h3>Poprzeczka i cylinder</h3><p>Najcięższy koniec. Idzie na samą górę, rzecz jasna.</p></li>
+      <li class="cue" data-k="ram"><h3>Suwak</h3><p>Dwa metry skoku i żadnych wątpliwości.</p></li>
+      <li class="cue" data-k="hydraulics"><h3>Hydraulika</h3><p>Zbiornik, dwa węże i całe ciśnienie.</p></li>
+      <li class="cue" data-k="arm"><h3>Ramię robota</h3><p>Nadzoruje. Nikt nigdy nie poprosił, żeby cokolwiek podniosło.</p></li>
+      <li class="cue" data-k="ports"><h3>Porty i wykończenie</h3><p>Mosiężne listwy, bo nie jesteśmy barbarzyńcami.</p></li>
+    </ol>
+    <div class="cue good" data-k="built"><h3>Arkusz 3: zbudowano</h3><p>A teraz do roboty. Jedno uderzenie, jedna blacha.</p></div>
+    <div class="cue" data-k="plate"><h3>Blacha <span data-plates>1</span></h3><p>Płaska, kwadratowa, lekko ciepła. Planeta potrzebuje jeszcze kilku.</p></div>
+    <div class="cue bad" data-k="air"><h3>Brzdęk</h3><p>Na matrycy pusto. Sztabka jeszcze jedzie.</p></div>
+    <div class="cue good" data-k="auto"><h3>Już wie, o co chodzi</h3><p>Prasa pracuje teraz sama. Możesz już iść. Przewijaj dalej.</p></div>
+    <button class="stamp" type="button" id="stamp" style="--n:5"><span>Tłocz</span></button>
+  </div>
+
+  <div class="caption" id="cap-deliver">
+    <img class="fig" loading="lazy" src="../fig-line.webp" width="900" height="648" alt="Cała linia: wiertnica, piec hutniczy, konstruktor i kapsuła Magazynu połączone taśmami">
+    <p class="count">Zlecenie 001 <i></i> dostawa</p>
+    <div class="cue" data-from="0"><h3>Blachy wyjeżdżają</h3><p>Ostatnia taśma. Prowadzi do jedynego budynku, którego nie musieliśmy składać.</p></div>
+    <div class="cue" data-from="0.3"><h3>Magazyn</h3><p>Kapsuła, w której wylądowaliśmy. Trafia tu wszystko, co wyprodukuje linia.</p></div>
+    <div class="cue good" data-from="0.54"><h3>Cała linia</h3><p>Jedna dziura, trzy maszyny, trzy taśmy. A wszystko to jednym kciukiem.</p></div>
+  </div>
+</div>
+
+<section id="end">
+  <div class="endwrap">
+    <p class="eyebrow">Zlecenie 001 <i></i> Status</p>
+    <h2>Pierwsze blachy dostarczone.<br>Została jeszcze jedna planeta.</h2>
+    <p class="lede">To były trzy maszyny. Do uruchomienia planety trzeba całej fabryki, a ta fabryka to gra.</p>
+    <p class="tally" aria-live="off">Blach w Magazynie do tej pory: <b data-delivered>0</b>. Wciąż brakuje mniej więcej jednej planety.</p>
+    <div class="game">
+      <img src="../assets/icon-192.webp" width="96" height="96" alt="Ikona aplikacji Coreward: niskopoligonalna planeta przecięta aż do świecącego rdzenia">
+      <div>
+        <h3>Coreward: Planet Factory</h3>
+        <p>Gra 3D o budowaniu fabryki na iPhone'a i Maca. Wyląduj na martwej planecie, ręcznie stawiaj wiertnice, piece hutnicze i taśmy i uruchom na nowo jej Rdzeń przez pięć obwodów: ciepło, wodę, wiatr, światło i życie.</p>
+        <a class="cta" href="https://apps.apple.com/us/app/id6831380137?pt=129521315&ct=home">Pobierz z App Store</a>
+      </div>
+    </div>
+    <ul class="facts">
+      <li><b>Początek za darmo.</b> Pełna gra kosztuje $4.99, raz, na iPhone'a i Maca.</li>
+      <li><b>Bez reklam, bez konta.</b> Działa offline.</li>
+      <li><b>Bez wrogów.</b> Nic nie atakuje twoich taśm. Jedyny przeciwnik to maszyna, która stoi bezczynnie.</li>
+      <li><b>Tylko w amerykańskim App Store.</b></li>
+    </ul>
+    <footer>
+      <nav id="guides" aria-label="Guides">
+        <span>Poradniki. Napisał je twórca Coreward i same o tym mówią:</span>
+        <a href="games-like-factorio-iphone/">Gry podobne do Factorio na iPhone'a i iPada</a>
+        <a href="factory-games-mac/">Gry o budowaniu fabryk na Maca</a>
+        <a href="games-like-builderment/">Gry podobne do Builderment na iPhone'a i iPada</a>
+      </nav>
+      <div id="support">
+        <p>Pytania, zgłoszenia błędów i uwagi: zostaw recenzję na <a href="https://apps.apple.com/us/app/id6831380137?pt=129521315&ct=home">stronie gry w App Store</a>. <a href="privacy.html">Polityka prywatności</a></p>
+        <form class="contact" id="contact" method="post" action="https://script.google.com/macros/s/AKfycbyHd8hbezXTpCHKgj5dipKZfhAqSnh6BpU_ePuBpRnAivzGVJU7WrgclCxkdq46ZoZp/exec" novalidate>
+  <p class="eyebrow">Albo napisz do nas tutaj</p>
+  <label for="c-message">Wiadomość</label>
+  <textarea id="c-message" name="message" rows="4" maxlength="2000" required aria-describedby="c-state"></textarea>
+  <label for="c-email">E-mail do odpowiedzi <em>opcjonalnie</em></label>
+  <input id="c-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120">
+  <label for="c-name">Imię <em>opcjonalnie</em></label>
+  <input id="c-name" name="name" type="text" autocomplete="name" maxlength="80">
+  <div class="trap" aria-hidden="true"><label for="c-website">Zostaw to pole puste</label><input id="c-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+  <button type="submit">Wyślij</button>
+  <p class="state" id="c-state" role="status" aria-live="polite"></p>
+</form>
+
+      </div>
+      <p>Coreward Planet Rescue Co. nie jest prawdziwą firmą. Maszyny pochodzą z gry. Tonaże są zmyślone. Ta strona nie używa plików cookie ani skryptów śledzących.</p>
+    </footer>
+  </div>
+</section>
+
+</main>
+<script type="application/json" id="l10n">{"lang":"pl","cjk":false,"js.fit":"Zamontuj część {n}","js.c_empty":"Wiadomość jest pusta. Tego akurat nie naprawimy.","js.c_bademail":"Ten adres do odpowiedzi nie wygląda na e-mail. Popraw go albo zostaw pole puste.","js.c_sending":"Wysyłanie.","js.c_sent":"Wysłano. Dziękujemy.","js.c_failed":"Nie udało się wysłać. Spróbuj ponownie za minutę albo zostaw recenzję na stronie gry w App Store.","sheet.title":"NAZWA","sheet.sheet":"ARKUSZ","sheet.n_of":"{n} Z 3","sheet.scale":"PODZIAŁKA","sheet.job":"ZLEC. 001  MARTWA PLANETA","sheet.drawn":"RYSOWAŁ","sheet.checked":"SPRAWDZIŁ","sheet.notes":"UWAGI","sheet.drawn_by":"Z. MĘCZONY","sheet.m1":"Wiertnica, poziom 3","sheet.m2":"Piec hutniczy","sheet.m3":"Konstruktor","sheet.s1.scale":"1:1 (DUŻY PAPIER)","sheet.s1.checked":"JESZCZE NIE","sheet.s2.checked":"NA CIEPŁO","sheet.s3.checked":"NA SŁUCH","sheet.s1.n1":"WSZYSTKIE WYMIARY W METRACH.","sheet.s1.n2":"NIE MIERZYĆ Z RYSUNKU.","sheet.s1.n3":"JEŚLI BUCZY, WYŁĄCZYĆ.","sheet.s2.n1":"NAJPIERW RZECZY CIĘŻKIE.","sheet.s2.n2":"RUDĘ ŁADOWAĆ OD STRONY TŁOKA.","sheet.s2.n3":"SZTABKI NIE LIZAĆ.","sheet.s3.n1":"CZĘŚCI MONTOWAĆ Z GÓRY, STANOWCZO.","sheet.s3.n2":"JEDNO UDERZENIE, JEDNA BLACHA.","sheet.s3.n3":"RĘCE Z DALA OD MATRYCY.","sheet.bore":"OTWÓR ŚR. 3.30","sheet.section":"PRZEKRÓJ A-A: PATRZ POD PAPIEREM","sheet.ore_flow":"RUDA >>","sheet.ore_in":"WLOT RUDY","sheet.ingot_out":"WYLOT SZTABEK","sheet.ingot_in":"WLOT SZTABEK","sheet.plate_out":"WYLOT BLACH","sheet.metre":"m"}</script>
+</body>
+</html>

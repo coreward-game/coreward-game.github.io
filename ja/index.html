@@ -1,0 +1,258 @@
+<!doctype html>
+<html data-script="cjk" lang="ja" class="static" data-lang="ja" data-root="../" data-page="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Coreward: Planet Factory | 組み立てが必要です</title>
+<meta name="description" content="採掘機、精錬炉、コンストラクターを設計図から部品1点ずつ組み立て、石1個が3台を通るまでを追います。iPhoneとMacの3D工場建設ゲーム「Coreward: Planet Factory」より。">
+<link rel="canonical" href="https://coreward-game.github.io/ja/">
+<link rel="alternate" hreflang="en" href="https://coreward-game.github.io/">
+<link rel="alternate" hreflang="de" href="https://coreward-game.github.io/de/">
+<link rel="alternate" hreflang="es-419" href="https://coreward-game.github.io/es-419/">
+<link rel="alternate" hreflang="fr" href="https://coreward-game.github.io/fr/">
+<link rel="alternate" hreflang="it" href="https://coreward-game.github.io/it/">
+<link rel="alternate" hreflang="ja" href="https://coreward-game.github.io/ja/">
+<link rel="alternate" hreflang="ko" href="https://coreward-game.github.io/ko/">
+<link rel="alternate" hreflang="pl" href="https://coreward-game.github.io/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://coreward-game.github.io/pt-br/">
+<link rel="alternate" hreflang="ru" href="https://coreward-game.github.io/ru/">
+<link rel="alternate" hreflang="tr" href="https://coreward-game.github.io/tr/">
+<link rel="alternate" hreflang="zh-Hans" href="https://coreward-game.github.io/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://coreward-game.github.io/zh-hant/">
+<link rel="alternate" hreflang="x-default" href="https://coreward-game.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coreward: Planet Factory">
+<meta property="og:title" content="死んだ惑星、ひとつ。組み立てが必要です。">
+<meta property="og:description" content="機械3台、設計図3枚、石1個。親指で組み立てます。iPhoneとMacの3D工場建設ゲーム「Coreward: Planet Factory」より。">
+<meta property="og:url" content="https://coreward-game.github.io/ja/">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:image" content="https://coreward-game.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#06142b">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<script>document.documentElement.classList.remove('static');</script>
+<script src="../assets/lang.js"></script>
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Coreward: Planet Factory",
+  "description": "死んだ惑星を再起動する3D工場建設ゲーム。",
+  "inLanguage": "ja",
+  "url": "https://coreward-game.github.io/ja/",
+  "image": "https://coreward-game.github.io/assets/og.jpg",
+  "genre": ["Simulation", "Strategy"],
+  "gamePlatform": ["iOS", "iPadOS", "macOS"],
+  "operatingSystem": "iOS 15.0 or later, iPadOS 15.0 or later, macOS 12.0 or later",
+  "applicationCategory": "Game",
+  "datePublished": "2026-12-01",
+  "softwareVersion": "1.0.3",
+  "contentRating": "4+",
+  "author": { "@type": "Organization", "name": "Coreward" },
+  "installUrl": "https://apps.apple.com/us/app/id6831380137?pt=129521315&ct=home"
+ }
+]
+</script>
+<!-- Google Analytics (account Coreward, stream "Coreward site"). EU/EEA, UK and Switzerland: consent denied by default, so no cookies, cookieless pings only. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TCXND30THB"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
+gtag('consent','default',{analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});
+gtag('set','ads_data_redaction',true);gtag('js',new Date());gtag('config','G-TCXND30THB',{allow_google_signals:false});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="apps.apple.com"]');if(!a)return;var ct='';try{ct=new URL(a.href).searchParams.get('ct')||'';}catch(_){}
+gtag('event','store_click',{ct:ct,lang:document.documentElement.lang,page:location.pathname,transport_type:'beacon'});},true);</script>
+  <script type="module" crossorigin src="../assets/main-CQ4sF_Wl.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/main-7gz1p3r-.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="poster" aria-hidden="true">図面1を広げています</div>
+<div id="marks" aria-hidden="true"></div>
+
+<header class="bar">
+  <a class="brand" href="#top" aria-label="Coreward Planet Rescue Co.">
+    <img src="../assets/icon-192.webp" width="28" height="28" alt="">
+    <span>Coreward <b>Planet Rescue Co.</b></span>
+  </a>
+  <nav>
+    <a class="barlink" href="#support">サポート</a>
+    <details class="lang"><summary aria-label="言語"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>日本語</span></summary><ul><li><a href="../" lang="en" hreflang="en" data-lang="en">English</a></li><li><a href="../de/" lang="de" hreflang="de" data-lang="de">Deutsch</a></li><li><a href="../es-419/" lang="es-419" hreflang="es-419" data-lang="es-419">Español (Latinoamérica)</a></li><li><a href="../fr/" lang="fr" hreflang="fr" data-lang="fr">Français</a></li><li><a href="../it/" lang="it" hreflang="it" data-lang="it">Italiano</a></li><li><a href="../ja/" lang="ja" hreflang="ja" data-lang="ja" aria-current="true">日本語</a></li><li><a href="../ko/" lang="ko" hreflang="ko" data-lang="ko">한국어</a></li><li><a href="../pl/" lang="pl" hreflang="pl" data-lang="pl">Polski</a></li><li><a href="../pt-br/" lang="pt-BR" hreflang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="../ru/" lang="ru" hreflang="ru" data-lang="ru">Русский</a></li><li><a href="../tr/" lang="tr" hreflang="tr" data-lang="tr">Türkçe</a></li><li><a href="../zh-hans/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="../zh-hant/" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details>
+    <button id="snd" type="button" aria-pressed="false" aria-label="サウンド">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="w" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="x" d="M16 9.5l5 5m0-5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <a class="get" href="https://apps.apple.com/us/app/id6831380137?pt=129521315&ct=home">ゲーム</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="act" id="act-build" style="--len:520">
+  <div class="hero">
+    <p class="eyebrow">案件 001 <i></i> 図面 1/3 <i class="wide"></i> <span class="wide">採掘機 レベル3</span></p>
+    <h1>死んだ惑星、ひとつ。<br>組み立てが必要です。</h1>
+    <p class="lede"><span class="wide">当社は、動かなくなった惑星を再起動します。 </span>手順1はドリルです。部品11点に分かれて届きます。</p>
+    <div class="herofoot">
+      <p class="scrollcue"><span class="chev" aria-hidden="true"><i></i><i></i><i></i></span><span class="t">スクロールで組み立て<em>横にドラッグすると回ります</em></span></p>
+      <p class="what">iPhoneとMac向けの3D工場建設ゲーム<a href="https://apps.apple.com/us/app/id6831380137?pt=129521315&ct=home">Coreward: Planet Factory</a>の現場マニュアルです。 <span class="mini"><a href="#support">サポート</a> <a href="privacy.html">プライバシー</a></span></p>
+    </div>
+  </div>
+</section>
+
+<section class="act" id="act-dig" style="--len:340"></section>
+<section class="act" id="act-ore" style="--len:300"></section>
+<section class="act" id="act-smelter" style="--len:300"></section>
+<section class="act" id="act-ingot" style="--len:180"></section>
+<section class="act" id="act-press" style="--len:300"></section>
+<section class="act" id="act-deliver" style="--len:460"></section>
+
+<div class="dock" id="dock">
+  <div class="caption" id="cap-build">
+    <img class="fig" loading="lazy" src="../fig-extractor.webp" width="900" height="648" alt="完成した採掘機：頂部にランプが3つ付いたやぐらが、自分の設計図の上に立っている">
+    <p class="count">図面1 <i></i> 部品 <b data-n>01</b>/11</p>
+    <ol class="parts">
+      <li class="cue" data-k="p0"><h3>基礎</h3><p>穴を囲むように打設します。主役は穴のほうです。</p></li>
+      <li class="cue" data-k="p1"><h3>台座</h3><p>警告用のしま模様つきです。こちらが本気だと、惑星にも分かってもらうためです。</p></li>
+      <li class="cue" data-k="p2"><h3>脚、4本組</h3><p>1本あたりの耐荷重は40トン。試験したのは1本です。</p></li>
+      <li class="cue" data-k="p3"><h3>掘削デッキ</h3><p>作業灯は3つ。暗闇で掘ると、何を見つけても手遅れになります。</p></li>
+      <li class="cue" data-k="p4"><h3>二連オーガー</h3><p>互いに逆向きに回ります。鉱石に発言権はありません。</p></li>
+      <li class="cue" data-k="p5"><h3>やぐらフレーム</h3><p>ラチス構造で9メートル。真鍮スリーブはレベル3の標準装備です。当社に買える範囲では、ほかのどれにも付いていません。</p></li>
+      <li class="cue" data-k="p6"><h3>巻き上げ支柱</h3><p>上から入れます。測るのは二度、下ろすのは一度です。</p></li>
+      <li class="cue" data-k="p7"><h3>頂部</h3><p>ここにランプが3つ。レベルひとつにつき1つです。どの機種かで揉めずに済みます。</p></li>
+      <li class="cue" data-k="p8"><h3>セパレーター</h3><p>タンクは2つ。片方は鉱石用、もう片方は鉱石ではないと判明したもの全部用です。</p></li>
+      <li class="cue" data-k="p9"><h3>配管、シュート、手すり</h3><p>手すりは検査官のためのものです。ほかに登る人はいません。</p></li>
+      <li class="cue" data-k="p10"><h3>出力ポート</h3><p>鉱石はここから出ていきます。その先は図面2の問題です。</p></li>
+    </ol>
+    <div class="cue good" data-k="done"><h3>図面1：完成</h3><p>ランプ点灯、オーガー回転中。いちばん驚いているのは技術部です。</p></div>
+  </div>
+
+  <div class="caption" id="cap-dig">
+    <img class="fig" loading="lazy" src="../fig-section.webp" width="900" height="648" alt="断面A-A：二連スクリューオーガーがローポリの岩の地層を掘り進んでいる">
+    <p class="count">断面A-A <i></i> 深さ <b data-n>0</b> m</p>
+    <div class="cue" data-from="0"><h3>次は紙の下を見ます</h3><p>そのままスクロールを続けます。掘る速さは、あなたの親指とまったく同じです。</p></div>
+    <div class="cue" data-from="0.2"><h3>灰</h3><p>この惑星は、しばらくスイッチが切れたままでした。これは、いわば棚のほこりです。</p></div>
+    <div class="cue" data-from="0.32"><h3>玄武岩</h3><p>硬くて灰色で、何でも自分への当てつけだと受け取ります。ビットは玄武岩対応品です。おおむね。</p></div>
+    <div class="cue" data-from="0.42"><h3>さびの層</h3><p>昔は鉄でした。その後、天気というものに出会いました。</p></div>
+    <div class="cue" data-from="0.5"><h3>また玄武岩</h3><p>地質部は、紫のほうは別物だと言って譲りません。掘り方は同じです。</p></div>
+    <div class="cue good" data-from="0.72"><h3>鉄鉱石</h3><p>さび色で、重く、調査報告のとおりの場所にありました。何事にも初めてはあります。</p></div>
+  </div>
+
+  <div class="caption" id="cap-ore">
+    <p class="count">鉱石の道</p>
+    <div class="cue" data-from="0"><h3>あの石を追います</h3><p>二連スクリューを上へ。50メートル、階段はありません。</p></div>
+    <div class="cue" data-from="0.27"><h3>デッキを渡り、シュートを下る</h3><p>ここは重力が無料でやってくれます。それでも請求はします。</p></div>
+    <div class="cue" data-from="0.52"><h3>ベルトの上へ</h3><p>ベルトは、石が来る一歩手前で敷かれていきます。工程管理部はこれをジャストインタイムと呼んでいます。</p></div>
+    <div class="cue" data-from="0.84"><h3>次は、図面2です</h3><p>石は到着しました。精錬炉はまだです。</p></div>
+  </div>
+
+  <div class="caption" id="cap-smelter">
+    <img class="fig" loading="lazy" src="../fig-smelter.webp" width="900" height="648" alt="点火した精錬炉：れんが屋根の炉の口が光り、鉱石がベルトで運ばれてくる">
+    <p class="count">図面2 <i></i> 取り付け済み <b data-n>0</b>/7</p>
+    <div class="cue" data-k="intro"><h3>精錬炉（お客様組立品）</h3><p>部品をタップすると、ボルトで固定されます。重いものから先に。鉱石が待っていますが、急かすつもりはありません。</p></div>
+    <ol class="parts">
+      <li class="cue" data-k="base"><h3>炉床スラブ</h3><p>ほかのすべてが、この上に載ります。載られることにかけては一流です。</p></li>
+      <li class="cue" data-k="body"><h3>炉体</h3><p>外はスレート、中は火、正面に口。手で餌を与えてはいけません。</p></li>
+      <li class="cue" data-k="bin"><h3>鉱石ホッパーとプッシャー</h3><p>ホッパーは鉱石をためておきます。プッシャーは鉱石に行き先を言い聞かせます。</p></li>
+      <li class="cue" data-k="hood"><h3>フード</h3><p>れんがの屋根です。熱は中に、天気の言い分は外に留めておきます。</p></li>
+      <li class="cue" data-k="chimney"><h3>煙突と配管</h3><p>上へ出ていったものは、よその部署の管轄です。</p></li>
+      <li class="cue" data-k="portin"><h3>入力ポート</h3><p>鉱石はここから入ります。ベルトが向かってくる側に取り付けます。</p></li>
+      <li class="cue" data-k="portout"><h3>出力ポート</h3><p>インゴットはここから出ます。この2つの取り違えは、既知の不具合です。</p></li>
+    </ol>
+    <div class="cue bad" data-k="nope"><h3>まだです</h3><p>その部品は、下に何かがないと付きません。ここの重力は融通が利きません。</p></div>
+    <div class="cue" data-k="auto"><h3>結構です、こちらでやります</h3><p>自動組み立てを開始しました。スクロールしていたのは見えていました。</p></div>
+    <div class="cue good" data-k="done"><h3>図面2：点火</h3><p>鉱石を入れ、1,100度かけて説得すると、インゴットが出てきます。</p></div>
+    <button class="skip" type="button" id="skip-smelter">おまかせします</button>
+  </div>
+
+  <div class="caption" id="cap-ingot">
+    <p class="count">インゴットの道</p>
+    <div class="cue" data-from="0"><h3>インゴット1本、まだ発光中</h3><p>運ばれるうちに冷めます。インゴットをなめるのはお控え願います。</p></div>
+    <div class="cue" data-from="0.7"><h3>次は、図面3です</h3><p>プレス機です。うるさいのはこれです。</p></div>
+  </div>
+
+  <div class="caption" id="cap-press">
+    <img class="fig" loading="lazy" src="../fig-press.webp" width="900" height="648" alt="完成したコンストラクター：金型テーブルをまたぐ門形プレス">
+    <p class="count">図面3 <i></i> プレス済み <b data-n>0</b>/9</p>
+    <div class="cue" data-k="intro"><h3>コンストラクター（要プレス）</h3><p>部品は設置位置の真上に吊られています。ボタンを押すと、次の部品が下りてきます。勢いよく。</p></div>
+    <ol class="parts">
+      <li class="cue" data-k="slab"><h3>ベッドプレート</h3><p>この機械が生涯に打つ打撃を、すべて受け止めます。たった今から。</p></li>
+      <li class="cue" data-k="hull"><h3>本体カバーとフード</h3><p>ローラーに指が入らないようにします。指から苦情がありました。</p></li>
+      <li class="cue" data-k="table"><h3>金型テーブルとローラー</h3><p>インゴットはここに座り、これから起きることについて考えます。</p></li>
+      <li class="cue" data-k="frames"><h3>サイドフレーム</h3><p>2本組です。1本だけのフレームは、柱と呼ばれるからです。</p></li>
+      <li class="cue" data-k="bridge"><h3>ブリッジとシリンダー</h3><p>重いほうです。当然、上に載せます。</p></li>
+      <li class="cue" data-k="ram"><h3>ラム</h3><p>ストロークは2メートル。迷いはありません。</p></li>
+      <li class="cue" data-k="hydraulics"><h3>油圧装置</h3><p>タンクが1基、ホースが2本。圧力は全部ここにあります。</p></li>
+      <li class="cue" data-k="arm"><h3>ロボットアーム</h3><p>監督役です。何かを持ち上げるよう頼まれたことは、一度もありません。</p></li>
+      <li class="cue" data-k="ports"><h3>ポートと仕上げ材</h3><p>真鍮の帯を付けます。当社も野蛮人ではありませんので。</p></li>
+    </ol>
+    <div class="cue good" data-k="built"><h3>図面3：完成</h3><p>あとは働かせるだけです。一打、一枚。</p></div>
+    <div class="cue" data-k="plate"><h3>鉄板 <span data-plates>1</span>枚目</h3><p>平らで四角く、まだほんのり温かい一枚です。惑星には、あと何枚か必要です。</p></div>
+    <div class="cue bad" data-k="air"><h3>ガシャン</h3><p>金型の上は空でした。インゴットはまだ移動中です。</p></div>
+    <div class="cue good" data-k="auto"><h3>コツをつかんだようです</h3><p>プレスはもうひとりで動きます。あなたはお役御免です。先へスクロールします。</p></div>
+    <button class="stamp" type="button" id="stamp" style="--n:6"><span>プレス</span></button>
+  </div>
+
+  <div class="caption" id="cap-deliver">
+    <img class="fig" loading="lazy" src="../fig-line.webp" width="900" height="648" alt="ライン全景：採掘機、精錬炉、コンストラクター、デポのカプセルがベルトでつながっている">
+    <p class="count">案件001 <i></i> 納品</p>
+    <div class="cue" data-from="0"><h3>鉄板、出荷</h3><p>最後のベルトです。行き先は、唯一組み立てずに済んだ建物です。</p></div>
+    <div class="cue" data-from="0.3"><h3>デポ</h3><p>当社が着陸に使ったカプセルです。ラインで作ったものは、すべてここに行き着きます。</p></div>
+    <div class="cue good" data-from="0.54"><h3>ライン全景</h3><p>穴ひとつ、機械3台、ベルト3本。あなたはこれを親指1本で建てました。</p></div>
+  </div>
+</div>
+
+<section id="end">
+  <div class="endwrap">
+    <p class="eyebrow">案件 001 <i></i> 状況</p>
+    <h2>最初の鉄板、納品済み。<br>残りは惑星ひとつ。</h2>
+    <p class="lede">以上が機械3台分です。惑星の再起動には工場がまるごと必要で、その工場はゲームになっています。</p>
+    <p class="tally" aria-live="off">現在デポにある鉄板：<b data-delivered>0</b>枚。まだ、惑星およそ1個分足りません。</p>
+    <div class="game">
+      <img src="../assets/icon-192.webp" width="96" height="96" alt="Corewardのアプリアイコン：光るコアまで断ち割られたローポリの惑星">
+      <div>
+        <h3>Coreward: Planet Factory</h3>
+        <p>iPhoneとMac向けの3D工場建設ゲームです。死んだ惑星に降り立ち、採掘機、精錬炉、ベルトを自分の手で置いていき、熱・水・風・光・生命の5つのループを経てコアを再起動します。</p>
+        <a class="cta" href="https://apps.apple.com/us/app/id6831380137?pt=129521315&ct=home">App Storeで入手</a>
+      </div>
+    </div>
+    <ul class="facts">
+      <li><b>無料で始められます。</b>フルゲームは$4.99の買い切りで、iPhoneとMacの両方で使えます。</li>
+      <li><b>広告なし、アカウント不要。</b>オフラインで動きます。</li>
+      <li><b>敵はいません。</b>ベルトを襲うものは何もありません。唯一の相手は、止まったままの機械です。</li>
+      <li><b>米国のApp Storeのみ。</b></li>
+    </ul>
+    <footer>
+      <nav id="guides" aria-label="Guides">
+        <span>ガイド（Corewardの作者が書いたもので、本文でもそう断っています）：</span>
+        <a href="games-like-factorio-iphone/">Factorioに似たiPhone・iPadゲーム</a>
+        <a href="factory-games-mac/">Macで遊べる工場建設ゲーム</a>
+        <a href="games-like-builderment/">Buildermentに似たiPhone・iPadゲーム</a>
+      </nav>
+      <div id="support">
+        <p>ご質問、不具合の報告、ご意見は、<a href="https://apps.apple.com/us/app/id6831380137?pt=129521315&ct=home">App Storeページ</a>のレビューで受け付けています。 <a href="privacy.html">プライバシーポリシー</a></p>
+        <form class="contact" id="contact" method="post" action="https://script.google.com/macros/s/AKfycbyHd8hbezXTpCHKgj5dipKZfhAqSnh6BpU_ePuBpRnAivzGVJU7WrgclCxkdq46ZoZp/exec" novalidate>
+  <p class="eyebrow">こちらに書いて送ることもできます</p>
+  <label for="c-message">メッセージ</label>
+  <textarea id="c-message" name="message" rows="4" maxlength="2000" required aria-describedby="c-state"></textarea>
+  <label for="c-email">返信用メールアドレス <em>任意</em></label>
+  <input id="c-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120">
+  <label for="c-name">お名前 <em>任意</em></label>
+  <input id="c-name" name="name" type="text" autocomplete="name" maxlength="80">
+  <div class="trap" aria-hidden="true"><label for="c-website">この欄は空のままにします</label><input id="c-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+  <button type="submit">送信</button>
+  <p class="state" id="c-state" role="status" aria-live="polite"></p>
+</form>
+
+      </div>
+      <p>Coreward Planet Rescue Co.は実在の会社ではありません。機械はゲームに登場するものです。トン数はでたらめです。このサイトはCookieもトラッカーも使用していません。</p>
+    </footer>
+  </div>
+</section>
+
+</main>
+<script type="application/json" id="l10n">{"lang":"ja","cjk":true,"js.fit":"部品{n}を取り付ける","js.c_empty":"メッセージが空です。これは当社でも直せません。","js.c_bademail":"返信先がメールアドレスに見えません。修正するか、空欄のままにします。","js.c_sending":"送信中です。","js.c_sent":"送信しました。ありがとうございます。","js.c_failed":"送信できませんでした。少し待ってもう一度試すか、代わりにApp Storeページにレビューを残す方法があります。","sheet.title":"名称","sheet.sheet":"図番","sheet.n_of":"{n}/3","sheet.scale":"尺度","sheet.job":"案件001  死んだ惑星ひとつ","sheet.drawn":"製図","sheet.checked":"検図","sheet.notes":"注記","sheet.drawn_by":"徹夜 明","sheet.m1":"採掘機 レベル3","sheet.m2":"精錬炉","sheet.m3":"コンストラクター","sheet.s1.scale":"1:1（用紙は特大）","sheet.s1.checked":"まだ","sheet.s2.checked":"温かいうちに","sheet.s3.checked":"耳で確認","sheet.s1.n1":"寸法はすべてメートル単位。","sheet.s1.n2":"図面から寸法を測らないこと。","sheet.s1.n3":"うなり始めたら電源を切ること。","sheet.s2.n1":"重いものから先に。","sheet.s2.n2":"鉱石はプッシャーのある側から。","sheet.s2.n3":"インゴットをなめないこと。","sheet.s3.n1":"部品は上から取り付ける。強めに。","sheet.s3.n2":"一打、一枚。","sheet.s3.n3":"金型に手を置かないこと。","sheet.bore":"穴径 φ3.30","sheet.section":"断面A-A：紙の下を参照","sheet.ore_flow":"鉱石 >>","sheet.ore_in":"鉱石IN","sheet.ingot_out":"インゴットOUT","sheet.ingot_in":"インゴットIN","sheet.plate_out":"鉄板OUT","sheet.metre":"m"}</script>
+</body>
+</html>

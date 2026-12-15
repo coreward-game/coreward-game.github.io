@@ -1,0 +1,258 @@
+<!doctype html>
+<html data-script="cjk" lang="zh-Hant" class="static" data-lang="zh-hant" data-root="../" data-page="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Coreward: Planet Factory | 需自行組裝</title>
+<meta name="description" content="照著藍圖，一件一件組出採礦機、熔煉爐與構件機，再跟著一塊石頭走完三台機器。出自 iPhone 與 Mac 的 3D 工廠遊戲 Coreward: Planet Factory。">
+<link rel="canonical" href="https://coreward-game.github.io/zh-hant/">
+<link rel="alternate" hreflang="en" href="https://coreward-game.github.io/">
+<link rel="alternate" hreflang="de" href="https://coreward-game.github.io/de/">
+<link rel="alternate" hreflang="es-419" href="https://coreward-game.github.io/es-419/">
+<link rel="alternate" hreflang="fr" href="https://coreward-game.github.io/fr/">
+<link rel="alternate" hreflang="it" href="https://coreward-game.github.io/it/">
+<link rel="alternate" hreflang="ja" href="https://coreward-game.github.io/ja/">
+<link rel="alternate" hreflang="ko" href="https://coreward-game.github.io/ko/">
+<link rel="alternate" hreflang="pl" href="https://coreward-game.github.io/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://coreward-game.github.io/pt-br/">
+<link rel="alternate" hreflang="ru" href="https://coreward-game.github.io/ru/">
+<link rel="alternate" hreflang="tr" href="https://coreward-game.github.io/tr/">
+<link rel="alternate" hreflang="zh-Hans" href="https://coreward-game.github.io/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://coreward-game.github.io/zh-hant/">
+<link rel="alternate" hreflang="x-default" href="https://coreward-game.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coreward: Planet Factory">
+<meta property="og:title" content="死寂星球一顆。需自行組裝。">
+<meta property="og:description" content="三台機器、三張藍圖、一塊石頭。用你的拇指把它們組起來。出自 iPhone 與 Mac 的 3D 工廠遊戲 Coreward: Planet Factory。">
+<meta property="og:url" content="https://coreward-game.github.io/zh-hant/">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:image" content="https://coreward-game.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#06142b">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<script>document.documentElement.classList.remove('static');</script>
+<script src="../assets/lang.js"></script>
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Coreward: Planet Factory",
+  "description": "一款 3D 工廠建造遊戲，任務是重新啟動一顆死寂的星球。",
+  "inLanguage": "zh-Hant",
+  "url": "https://coreward-game.github.io/zh-hant/",
+  "image": "https://coreward-game.github.io/assets/og.jpg",
+  "genre": ["Simulation", "Strategy"],
+  "gamePlatform": ["iOS", "iPadOS", "macOS"],
+  "operatingSystem": "iOS 15.0 or later, iPadOS 15.0 or later, macOS 12.0 or later",
+  "applicationCategory": "Game",
+  "datePublished": "2026-12-01",
+  "softwareVersion": "1.0.3",
+  "contentRating": "4+",
+  "author": { "@type": "Organization", "name": "Coreward" },
+  "installUrl": "https://apps.apple.com/us/app/id6831380137?pt=129521315&ct=home"
+ }
+]
+</script>
+<!-- Google Analytics (account Coreward, stream "Coreward site"). EU/EEA, UK and Switzerland: consent denied by default, so no cookies, cookieless pings only. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TCXND30THB"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
+gtag('consent','default',{analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});
+gtag('set','ads_data_redaction',true);gtag('js',new Date());gtag('config','G-TCXND30THB',{allow_google_signals:false});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="apps.apple.com"]');if(!a)return;var ct='';try{ct=new URL(a.href).searchParams.get('ct')||'';}catch(_){}
+gtag('event','store_click',{ct:ct,lang:document.documentElement.lang,page:location.pathname,transport_type:'beacon'});},true);</script>
+  <script type="module" crossorigin src="../assets/main-CQ4sF_Wl.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/main-7gz1p3r-.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="poster" aria-hidden="true">正在攤開圖紙 1</div>
+<div id="marks" aria-hidden="true"></div>
+
+<header class="bar">
+  <a class="brand" href="#top" aria-label="Coreward Planet Rescue Co.">
+    <img src="../assets/icon-192.webp" width="28" height="28" alt="">
+    <span>Coreward <b>Planet Rescue Co.</b></span>
+  </a>
+  <nav>
+    <a class="barlink" href="#support">支援</a>
+    <details class="lang"><summary aria-label="語言"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>繁體</span></summary><ul><li><a href="../" lang="en" hreflang="en" data-lang="en">English</a></li><li><a href="../de/" lang="de" hreflang="de" data-lang="de">Deutsch</a></li><li><a href="../es-419/" lang="es-419" hreflang="es-419" data-lang="es-419">Español (Latinoamérica)</a></li><li><a href="../fr/" lang="fr" hreflang="fr" data-lang="fr">Français</a></li><li><a href="../it/" lang="it" hreflang="it" data-lang="it">Italiano</a></li><li><a href="../ja/" lang="ja" hreflang="ja" data-lang="ja">日本語</a></li><li><a href="../ko/" lang="ko" hreflang="ko" data-lang="ko">한국어</a></li><li><a href="../pl/" lang="pl" hreflang="pl" data-lang="pl">Polski</a></li><li><a href="../pt-br/" lang="pt-BR" hreflang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="../ru/" lang="ru" hreflang="ru" data-lang="ru">Русский</a></li><li><a href="../tr/" lang="tr" hreflang="tr" data-lang="tr">Türkçe</a></li><li><a href="../zh-hans/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="../zh-hant/" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-hant" aria-current="true">繁體中文</a></li></ul></details>
+    <button id="snd" type="button" aria-pressed="false" aria-label="聲音">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="w" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="x" d="M16 9.5l5 5m0-5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <a class="get" href="https://apps.apple.com/us/app/id6831380137?pt=129521315&ct=home">遊戲</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="act" id="act-build" style="--len:520">
+  <div class="hero">
+    <p class="eyebrow">工單 001 <i></i> 圖紙 1／3 <i class="wide"></i> <span class="wide">採礦機 3 級</span></p>
+    <h1>死寂星球一顆。<br>需自行組裝。</h1>
+    <p class="lede"><span class="wide">我們專門重新啟動停擺的星球。 </span>第一步是一台鑽機。出貨時拆成十一件。</p>
+    <div class="herofoot">
+      <p class="scrollcue"><span class="chev" aria-hidden="true"><i></i><i></i><i></i></span><span class="t">往下捲動，動手組裝<em>左右拖曳即可旋轉</em></span></p>
+      <p class="what"><a href="https://apps.apple.com/us/app/id6831380137?pt=129521315&ct=home">Coreward: Planet Factory</a> 的現場作業手冊。這是一款 iPhone 與 Mac 上的 3D 工廠建造遊戲。 <span class="mini"><a href="#support">支援</a> <a href="privacy.html">隱私權</a></span></p>
+    </div>
+  </div>
+</section>
+
+<section class="act" id="act-dig" style="--len:340"></section>
+<section class="act" id="act-ore" style="--len:300"></section>
+<section class="act" id="act-smelter" style="--len:300"></section>
+<section class="act" id="act-ingot" style="--len:180"></section>
+<section class="act" id="act-press" style="--len:300"></section>
+<section class="act" id="act-deliver" style="--len:460"></section>
+
+<div class="dock" id="dock">
+  <div class="caption" id="cap-build">
+    <img class="fig" loading="lazy" src="../fig-extractor.webp" width="900" height="648" alt="採礦機完工：塔頂有三盞燈的井架，立在自己的藍圖上">
+    <p class="count">圖紙 1 <i></i> 零件 <b data-n>01</b>／11</p>
+    <ol class="parts">
+      <li class="cue" data-k="p0"><h3>地基</h3><p>圍著一個洞灌漿而成。那個洞才是重點。</p></li>
+      <li class="cue" data-k="p1"><h3>基座</h3><p>漆上警示斜紋，讓這顆星球知道我們是來真的。</p></li>
+      <li class="cue" data-k="p2"><h3>支腳，一組四支</h3><p>每支額定承重 40 公噸。實際測過其中一支。</p></li>
+      <li class="cue" data-k="p3"><h3>鑽台</h3><p>三盞工作燈。摸黑鑽井，東西總是發現得太晚。</p></li>
+      <li class="cue" data-k="p4"><h3>雙螺旋鑽</h3><p>兩支轉向相反。礦石沒有表決權。</p></li>
+      <li class="cue" data-k="p5"><h3>井架</h3><p>九公尺高的桁架。黃銅套管是 3 級的標準配備；其他我們買得起的東西，一律沒有。</p></li>
+      <li class="cue" data-k="p6"><h3>升降柱</h3><p>從頂端放進去。三思而後放。</p></li>
+      <li class="cue" data-k="p7"><h3>塔頂</h3><p>上面三盞燈，一級一盞。省得大家爭論這是哪一款。</p></li>
+      <li class="cue" data-k="p8"><h3>分離器</h3><p>兩個槽。一個裝礦石，一個裝所有後來發現不是礦石的東西。</p></li>
+      <li class="cue" data-k="p9"><h3>管線、滑槽、扶手</h3><p>扶手是給檢查員用的。其他人不會上去。</p></li>
+      <li class="cue" data-k="p10"><h3>輸出接口</h3><p>礦石從這裡離開。接下來去哪裡，是圖紙 2 的事。</p></li>
+    </ol>
+    <div class="cue good" data-k="done"><h3>圖紙 1：完工</h3><p>燈亮了，螺旋鑽在轉。最驚訝的是工程部。</p></div>
+  </div>
+
+  <div class="caption" id="cap-dig">
+    <img class="fig" loading="lazy" src="../fig-section.webp" width="900" height="648" alt="A-A 剖面：雙螺旋鑽鑽穿低多邊形的岩層">
+    <p class="count">A-A 剖面 <i></i> 深度 <b data-n>0</b> 公尺</p>
+    <div class="cue" data-from="0"><h3>現在看看圖紙底下</h3><p>繼續捲動。你的拇指多快，它就鑽多快。</p></div>
+    <div class="cue" data-from="0.2"><h3>灰燼</h3><p>這顆星球關機有一陣子了。這一層是架子上積的灰。</p></div>
+    <div class="cue" data-from="0.32"><h3>玄武岩</h3><p>又硬又灰，而且什麼事都覺得是在針對它。鑽頭的規格應付得了。基本上。</p></div>
+    <div class="cue" data-from="0.42"><h3>鐵鏽層</h3><p>曾經是鐵。後來遇上了天氣。</p></div>
+    <div class="cue" data-from="0.5"><h3>又是玄武岩</h3><p>地質部堅持紫色的是另一種東西。我們照鑽不誤。</p></div>
+    <div class="cue good" data-from="0.72"><h3>鐵礦石</h3><p>鏽色、沉重，位置跟探勘報告寫的一模一樣。凡事總有第一次。</p></div>
+  </div>
+
+  <div class="caption" id="cap-ore">
+    <p class="count">礦石之道</p>
+    <div class="cue" data-from="0"><h3>跟上那塊石頭</h3><p>順著雙螺旋往上。五十公尺，沒有樓梯。</p></div>
+    <div class="cue" data-from="0.27"><h3>橫越鑽台，滑下滑槽</h3><p>這一段由重力免費代勞。我們照樣請款。</p></div>
+    <div class="cue" data-from="0.52"><h3>上輸送帶</h3><p>輸送帶剛好搶在石頭前面一步鋪好。排程部說這叫精實生產。</p></div>
+    <div class="cue" data-from="0.84"><h3>下一站：圖紙 2</h3><p>石頭到了。熔煉爐還沒到。</p></div>
+  </div>
+
+  <div class="caption" id="cap-smelter">
+    <img class="fig" loading="lazy" src="../fig-smelter.webp" width="900" height="648" alt="熔煉爐點火：磚砌屋頂的熔爐，爐口發著紅光，礦石由輸送帶送達">
+    <p class="count">圖紙 2 <i></i> 已裝上 <b data-n>0</b>／7</p>
+    <div class="cue" data-k="intro"><h3>熔煉爐，平整包裝</h3><p>輕點零件，把它鎖上去。重的先裝。礦石正在等，但請不要有壓力。</p></div>
+    <ol class="parts">
+      <li class="cue" data-k="base"><h3>爐床底板</h3><p>其他零件全都站在它上面。被站這件事，它非常在行。</p></li>
+      <li class="cue" data-k="body"><h3>爐體</h3><p>外面是石板，裡面是火，正面有一張嘴。請勿用手餵食。</p></li>
+      <li class="cue" data-k="bin"><h3>礦石斗與推桿</h3><p>礦石斗負責裝礦石。推桿負責向礦石說明它要去哪裡。</p></li>
+      <li class="cue" data-k="hood"><h3>爐罩</h3><p>磚砌的屋頂。把熱留在裡面，把天氣的意見擋在外面。</p></li>
+      <li class="cue" data-k="chimney"><h3>煙囪與管線</h3><p>往上冒的東西歸別的部門管。</p></li>
+      <li class="cue" data-k="portin"><h3>輸入接口</h3><p>礦石從這裡進去。裝在輸送帶指著的那一端。</p></li>
+      <li class="cue" data-k="portout"><h3>輸出接口</h3><p>鐵錠從這裡出來。兩個裝反屬於已知問題。</p></li>
+    </ol>
+    <div class="cue bad" data-k="nope"><h3>還不行</h3><p>那個零件底下得先有東西。這裡的重力管得很嚴。</p></div>
+    <div class="cue" data-k="auto"><h3>好吧，我們來</h3><p>已啟動自動組裝。我們看到你一直在捲。</p></div>
+    <div class="cue good" data-k="done"><h3>圖紙 2：點火</h3><p>礦石進去，經過 1,100 度的勸說，鐵錠出來。</p></div>
+    <button class="skip" type="button" id="skip-smelter">幫我裝好</button>
+  </div>
+
+  <div class="caption" id="cap-ingot">
+    <p class="count">鐵錠之道</p>
+    <div class="cue" data-from="0"><h3>鐵錠一塊，還在發紅</h3><p>路上會慢慢冷卻。請勿舔鐵錠。</p></div>
+    <div class="cue" data-from="0.7"><h3>下一站：圖紙 3</h3><p>一台沖壓機。最吵的就是它。</p></div>
+  </div>
+
+  <div class="caption" id="cap-press">
+    <img class="fig" loading="lazy" src="../fig-press.webp" width="900" height="648" alt="構件機完工：一座門型沖壓機橫跨在模台上方">
+    <p class="count">圖紙 3 <i></i> 已沖壓 <b data-n>0</b>／9</p>
+    <div class="cue" data-k="intro"><h3>構件機，需自行沖壓</h3><p>零件懸在預定位置的上方。按下按鈕，下一件就落下來。很用力。</p></div>
+    <ol class="parts">
+      <li class="cue" data-k="slab"><h3>床台</h3><p>這台機器這輩子的每一擊，都由它承受。現在開始。</p></li>
+      <li class="cue" data-k="hull"><h3>機殼與護罩</h3><p>防止手指跑進滾輪。手指抱怨過。</p></li>
+      <li class="cue" data-k="table"><h3>模台與滾輪</h3><p>鐵錠坐在這裡，想一想接下來會發生什麼事。</p></li>
+      <li class="cue" data-k="frames"><h3>側機架</h3><p>一共兩座，因為只有一座的話，那叫柱子。</p></li>
+      <li class="cue" data-k="bridge"><h3>橫樑與油壓缸</h3><p>最重的那一頭。當然是放在最上面。</p></li>
+      <li class="cue" data-k="ram"><h3>沖頭</h3><p>行程兩公尺，從不三思。</p></li>
+      <li class="cue" data-k="hydraulics"><h3>油壓系統</h3><p>一個油箱、兩條軟管，以及全部的壓力。</p></li>
+      <li class="cue" data-k="arm"><h3>機械手臂</h3><p>負責監工。從來沒有人請它搬過任何東西。</p></li>
+      <li class="cue" data-k="ports"><h3>接口與飾條</h3><p>黃銅飾條，因為我們又不是野蠻人。</p></li>
+    </ol>
+    <div class="cue good" data-k="built"><h3>圖紙 3：完工</h3><p>現在讓它上工。一擊一板。</p></div>
+    <div class="cue" data-k="plate"><h3>第 <span data-plates>1</span> 片鐵板</h3><p>平整、方正、微溫。這顆星球還需要再多幾片。</p></div>
+    <div class="cue bad" data-k="air"><h3>鏘</h3><p>模具上什麼都沒有。鐵錠還在路上。</p></div>
+    <div class="cue good" data-k="auto"><h3>它抓到訣竅了</h3><p>沖壓機現在會自己運轉了。你可以走了。繼續往下捲。</p></div>
+    <button class="stamp" type="button" id="stamp" style="--n:5"><span>沖壓</span></button>
+  </div>
+
+  <div class="caption" id="cap-deliver">
+    <img class="fig" loading="lazy" src="../fig-line.webp" width="900" height="648" alt="整條產線：採礦機、熔煉爐、構件機與倉庫艙，以輸送帶相連">
+    <p class="count">工單 001 <i></i> 交貨</p>
+    <div class="cue" data-from="0"><h3>鐵板出貨</h3><p>最後一條輸送帶。通往唯一一棟不必我們自己組裝的建築。</p></div>
+    <div class="cue" data-from="0.3"><h3>倉庫</h3><p>就是我們降落時搭的那個艙。產線做出來的東西，最後都到這裡。</p></div>
+    <div class="cue good" data-from="0.54"><h3>整條產線</h3><p>一個洞、三台機器、三條輸送帶。全是你用一根拇指蓋出來的。</p></div>
+  </div>
+</div>
+
+<section id="end">
+  <div class="endwrap">
+    <p class="eyebrow">工單 001 <i></i> 狀態</p>
+    <h2>首批鐵板已交貨。<br>還剩一顆星球。</h2>
+    <p class="lede">剛才那是三台機器。重新啟動一顆星球需要一整座工廠，而那座工廠是一款遊戲。</p>
+    <p class="tally" aria-live="off">倉庫目前的鐵板：<b data-delivered>0</b> 片。大約還差一顆星球。</p>
+    <div class="game">
+      <img src="../assets/icon-192.webp" width="96" height="96" alt="Coreward App 圖像：一顆剖開、露出發光核心的低多邊形星球">
+      <div>
+        <h3>Coreward: Planet Factory</h3>
+        <p>iPhone 與 Mac 上的 3D 工廠建造遊戲。降落在一顆死寂的星球上，親手擺放採礦機、熔煉爐與輸送帶，接通五條循環：熱、水、風、光與生命，重新啟動它的核心。</p>
+        <a class="cta" href="https://apps.apple.com/us/app/id6831380137?pt=129521315&ct=home">在 App Store 下載</a>
+      </div>
+    </div>
+    <ul class="facts">
+      <li><b>免費開始遊玩。</b>完整版遊戲 $4.99，一次買斷，iPhone 與 Mac 通用。</li>
+      <li><b>沒有廣告，不用帳號。</b>可離線遊玩。</li>
+      <li><b>沒有敵人。</b>沒有東西會攻擊你的輸送帶。唯一的對手，是一台閒著沒事做的機器。</li>
+      <li><b>僅在美國 App Store 上架。</b></li>
+    </ul>
+    <footer>
+      <nav id="guides" aria-label="Guides">
+        <span>以下指南由 Coreward 的開發者撰寫，文中也都講明了：</span>
+        <a href="games-like-factorio-iphone/">類似 Factorio（異星工廠）的 iPhone 與 iPad 遊戲</a>
+        <a href="factory-games-mac/">Mac 能玩的工廠遊戲</a>
+        <a href="games-like-builderment/">類似 Builderment 的 iPhone 與 iPad 遊戲</a>
+      </nav>
+      <div id="support">
+        <p>有問題、要回報錯誤或想提供意見：請到 <a href="https://apps.apple.com/us/app/id6831380137?pt=129521315&ct=home">App Store 頁面</a>留下評論。 <a href="privacy.html">隱私權政策</a></p>
+        <form class="contact" id="contact" method="post" action="https://script.google.com/macros/s/AKfycbyHd8hbezXTpCHKgj5dipKZfhAqSnh6BpU_ePuBpRnAivzGVJU7WrgclCxkdq46ZoZp/exec" novalidate>
+  <p class="eyebrow">或是直接在這裡寫給我們</p>
+  <label for="c-message">訊息</label>
+  <textarea id="c-message" name="message" rows="4" maxlength="2000" required aria-describedby="c-state"></textarea>
+  <label for="c-email">回覆用的電子郵件 <em>選填</em></label>
+  <input id="c-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120">
+  <label for="c-name">姓名 <em>選填</em></label>
+  <input id="c-name" name="name" type="text" autocomplete="name" maxlength="80">
+  <div class="trap" aria-hidden="true"><label for="c-website">此欄請留空</label><input id="c-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+  <button type="submit">送出</button>
+  <p class="state" id="c-state" role="status" aria-live="polite"></p>
+</form>
+
+      </div>
+      <p>Coreward Planet Rescue Co. 不是真實存在的公司。機器出自遊戲。噸數是編的。本網站不使用 Cookie，也沒有任何追蹤器。</p>
+    </footer>
+  </div>
+</section>
+
+</main>
+<script type="application/json" id="l10n">{"lang":"zh-Hant","cjk":true,"js.fit":"安裝零件 {n}","js.c_empty":"訊息是空的。這個我們修不了。","js.c_bademail":"這個回覆地址看起來不像電子郵件。請修正，或乾脆留空。","js.c_sending":"傳送中。","js.c_sent":"已送出。謝謝。","js.c_failed":"沒有送出去。請過一分鐘再試，或改到 App Store 頁面留下評論。","sheet.title":"圖名","sheet.sheet":"張數","sheet.n_of":"{n} / 3","sheet.scale":"比例","sheet.job":"工單 001  死寂星球一顆","sheet.drawn":"繪圖","sheet.checked":"審核","sheet.notes":"備註","sheet.drawn_by":"郝想睡","sheet.m1":"採礦機 3 級","sheet.m2":"熔煉爐","sheet.m3":"構件機","sheet.s1.scale":"1:1（紙很大）","sheet.s1.checked":"尚未","sheet.s2.checked":"趁熱","sheet.s3.checked":"用聽的","sheet.s1.n1":"尺寸單位一律為公尺。","sheet.s1.n2":"請勿依圖面比例量取尺寸。","sheet.s1.n3":"發出嗡嗡聲就關掉。","sheet.s2.n1":"重的先裝。","sheet.s2.n2":"礦石從有推桿的那一端進。","sheet.s2.n3":"請勿舔鐵錠。","sheet.s3.n1":"零件由上方裝入，要用力。","sheet.s3.n2":"一擊一板。","sheet.s3.n3":"手請遠離模具。","sheet.bore":"孔徑 3.30","sheet.section":"A-A 剖面：見圖紙底下","sheet.ore_flow":"礦石 >>","sheet.ore_in":"礦石入口","sheet.ingot_out":"鐵錠出口","sheet.ingot_in":"鐵錠入口","sheet.plate_out":"鐵板出口","sheet.metre":"m"}</script>
+</body>
+</html>

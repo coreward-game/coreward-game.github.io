@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ru" class="static" data-lang="ru" data-root="../" data-page="">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Coreward: Planet Factory | Требуется сборка</title>
+<meta name="description" content="Соберите по чертежам бур, плавильню и конструктор, деталь за деталью, и проведите через них один камень. Из Coreward: Planet Factory, 3D-фабрики для iPhone и Mac.">
+<link rel="canonical" href="https://coreward-game.github.io/ru/">
+<link rel="alternate" hreflang="en" href="https://coreward-game.github.io/">
+<link rel="alternate" hreflang="de" href="https://coreward-game.github.io/de/">
+<link rel="alternate" hreflang="es-419" href="https://coreward-game.github.io/es-419/">
+<link rel="alternate" hreflang="fr" href="https://coreward-game.github.io/fr/">
+<link rel="alternate" hreflang="it" href="https://coreward-game.github.io/it/">
+<link rel="alternate" hreflang="ja" href="https://coreward-game.github.io/ja/">
+<link rel="alternate" hreflang="ko" href="https://coreward-game.github.io/ko/">
+<link rel="alternate" hreflang="pl" href="https://coreward-game.github.io/pl/">
+<link rel="alternate" hreflang="pt-BR" href="https://coreward-game.github.io/pt-br/">
+<link rel="alternate" hreflang="ru" href="https://coreward-game.github.io/ru/">
+<link rel="alternate" hreflang="tr" href="https://coreward-game.github.io/tr/">
+<link rel="alternate" hreflang="zh-Hans" href="https://coreward-game.github.io/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://coreward-game.github.io/zh-hant/">
+<link rel="alternate" hreflang="x-default" href="https://coreward-game.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Coreward: Planet Factory">
+<meta property="og:title" content="Одна мёртвая планета. Требуется сборка.">
+<meta property="og:description" content="Три станка, три чертежа, один камень. Собираются одним пальцем. Станки — из Coreward: Planet Factory, 3D-игры про фабрику для iPhone и Mac.">
+<meta property="og:url" content="https://coreward-game.github.io/ru/">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:image" content="https://coreward-game.github.io/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#06142b">
+<link rel="icon" type="image/png" href="../assets/favicon.png">
+<link rel="apple-touch-icon" href="../assets/apple-touch-icon.png">
+<script>document.documentElement.classList.remove('static');</script>
+<script src="../assets/lang.js"></script>
+<script type="application/ld+json">
+[
+ {
+  "@context": "https://schema.org",
+  "@type": "VideoGame",
+  "name": "Coreward: Planet Factory",
+  "description": "3D-игра про строительство фабрики и возвращение к жизни мёртвой планеты.",
+  "inLanguage": "ru",
+  "url": "https://coreward-game.github.io/ru/",
+  "image": "https://coreward-game.github.io/assets/og.jpg",
+  "genre": ["Simulation", "Strategy"],
+  "gamePlatform": ["iOS", "iPadOS", "macOS"],
+  "operatingSystem": "iOS 15.0 or later, iPadOS 15.0 or later, macOS 12.0 or later",
+  "applicationCategory": "Game",
+  "datePublished": "2026-12-01",
+  "softwareVersion": "1.0.3",
+  "contentRating": "4+",
+  "author": { "@type": "Organization", "name": "Coreward" },
+  "installUrl": "https://apps.apple.com/us/app/id6831380137?pt=129521315&ct=home"
+ }
+]
+</script>
+<!-- Google Analytics (account Coreward, stream "Coreward site"). EU/EEA, UK and Switzerland: consent denied by default, so no cookies, cookieless pings only. -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-TCXND30THB"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}
+gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',analytics_storage:'granted'});
+gtag('consent','default',{analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});
+gtag('set','ads_data_redaction',true);gtag('js',new Date());gtag('config','G-TCXND30THB',{allow_google_signals:false});
+document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href*="apps.apple.com"]');if(!a)return;var ct='';try{ct=new URL(a.href).searchParams.get('ct')||'';}catch(_){}
+gtag('event','store_click',{ct:ct,lang:document.documentElement.lang,page:location.pathname,transport_type:'beacon'});},true);</script>
+  <script type="module" crossorigin src="../assets/main-CQ4sF_Wl.js"></script>
+  <link rel="stylesheet" crossorigin href="../assets/main-7gz1p3r-.css">
+</head>
+<body>
+<canvas id="gl" aria-hidden="true"></canvas>
+<div id="poster" aria-hidden="true">Разворачиваем лист 1</div>
+<div id="marks" aria-hidden="true"></div>
+
+<header class="bar">
+  <a class="brand" href="#top" aria-label="Coreward Planet Rescue Co.">
+    <img src="../assets/icon-192.webp" width="28" height="28" alt="">
+    <span>Coreward <b>Planet Rescue Co.</b></span>
+  </a>
+  <nav>
+    <a class="barlink" href="#support">Поддержка</a>
+    <details class="lang"><summary aria-label="Язык"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c3 3.2 3 14.8 0 18M12 3c-3 3.2-3 14.8 0 18" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><span>RU</span></summary><ul><li><a href="../" lang="en" hreflang="en" data-lang="en">English</a></li><li><a href="../de/" lang="de" hreflang="de" data-lang="de">Deutsch</a></li><li><a href="../es-419/" lang="es-419" hreflang="es-419" data-lang="es-419">Español (Latinoamérica)</a></li><li><a href="../fr/" lang="fr" hreflang="fr" data-lang="fr">Français</a></li><li><a href="../it/" lang="it" hreflang="it" data-lang="it">Italiano</a></li><li><a href="../ja/" lang="ja" hreflang="ja" data-lang="ja">日本語</a></li><li><a href="../ko/" lang="ko" hreflang="ko" data-lang="ko">한국어</a></li><li><a href="../pl/" lang="pl" hreflang="pl" data-lang="pl">Polski</a></li><li><a href="../pt-br/" lang="pt-BR" hreflang="pt-BR" data-lang="pt-br">Português (Brasil)</a></li><li><a href="../ru/" lang="ru" hreflang="ru" data-lang="ru" aria-current="true">Русский</a></li><li><a href="../tr/" lang="tr" hreflang="tr" data-lang="tr">Türkçe</a></li><li><a href="../zh-hans/" lang="zh-Hans" hreflang="zh-Hans" data-lang="zh-hans">简体中文</a></li><li><a href="../zh-hant/" lang="zh-Hant" hreflang="zh-Hant" data-lang="zh-hant">繁體中文</a></li></ul></details>
+    <button id="snd" type="button" aria-pressed="false" aria-label="Звук">
+      <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z" fill="currentColor"/><path class="w" d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><path class="x" d="M16 9.5l5 5m0-5l-5 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    </button>
+    <a class="get" href="https://apps.apple.com/us/app/id6831380137?pt=129521315&ct=home">Игра</a>
+  </nav>
+</header>
+
+<main id="top">
+
+<section class="act" id="act-build" style="--len:520">
+  <div class="hero">
+    <p class="eyebrow">Заказ 001 <i></i> Лист 1 из 3 <i class="wide"></i> <span class="wide">Бур 3 ур.</span></p>
+    <h1>Одна мёртвая планета.<br>Требуется сборка.</h1>
+    <p class="lede"><span class="wide">Мы перезапускаем планеты, которые перестали работать. </span>Шаг первый — бур. Поставляется одиннадцатью деталями.</p>
+    <div class="herofoot">
+      <p class="scrollcue"><span class="chev" aria-hidden="true"><i></i><i></i><i></i></span><span class="t">Листайте и собирайте<em>Тяните вбок, чтобы повернуть</em></span></p>
+      <p class="what">Полевое руководство к <a href="https://apps.apple.com/us/app/id6831380137?pt=129521315&ct=home">Coreward: Planet Factory</a>, 3D-игре про строительство фабрики для iPhone и Mac. <span class="mini"><a href="#support">Поддержка</a> <a href="privacy.html">Конфиденциальность</a></span></p>
+    </div>
+  </div>
+</section>
+
+<section class="act" id="act-dig" style="--len:340"></section>
+<section class="act" id="act-ore" style="--len:300"></section>
+<section class="act" id="act-smelter" style="--len:300"></section>
+<section class="act" id="act-ingot" style="--len:180"></section>
+<section class="act" id="act-press" style="--len:300"></section>
+<section class="act" id="act-deliver" style="--len:460"></section>
+
+<div class="dock" id="dock">
+  <div class="caption" id="cap-build">
+    <img class="fig" loading="lazy" src="../fig-extractor.webp" width="900" height="648" alt="Бур в сборе: мачта с тремя лампами на оголовке стоит на собственном чертеже">
+    <p class="count">Лист 1 <i></i> деталь <b data-n>01</b> из 11</p>
+    <ol class="parts">
+      <li class="cue" data-k="p0"><h3>Фундамент</h3><p>Залит вокруг дыры. Ради дыры всё и затевалось.</p></li>
+      <li class="cue" data-k="p1"><h3>Основание</h3><p>Сигнальные полосы. Чтобы планета понимала: мы всерьёз.</p></li>
+      <li class="cue" data-k="p2"><h3>Опоры, 4 шт.</h3><p>Каждая рассчитана на 40 тонн. Испытывали на одной.</p></li>
+      <li class="cue" data-k="p3"><h3>Буровая площадка</h3><p>Три рабочие лампы. Кто бурит в темноте, узнаёт обо всём слишком поздно.</p></li>
+      <li class="cue" data-k="p4"><h3>Спаренные шнеки</h3><p>Вращаются в разные стороны. Мнения руды никто не спрашивал.</p></li>
+      <li class="cue" data-k="p5"><h3>Каркас мачты</h3><p>Девять метров решётки. Из всего, что нам по карману, латунные втулки в базе идут только на третьем уровне.</p></li>
+      <li class="cue" data-k="p6"><h3>Подъёмная колонна</h3><p>Вставляется сверху. Семь раз отмерь, один раз опусти.</p></li>
+      <li class="cue" data-k="p7"><h3>Оголовок</h3><p>Здесь три лампы, по одной на уровень. Чтобы не спорить, какая это модель.</p></li>
+      <li class="cue" data-k="p8"><h3>Сепаратор</h3><p>Два бака. Один для руды, второй для всего, что рудой не оказалось.</p></li>
+      <li class="cue" data-k="p9"><h3>Трубы, жёлоб, перила</h3><p>Перила — для инспектора. Больше туда никто не поднимается.</p></li>
+      <li class="cue" data-k="p10"><h3>Выходной порт</h3><p>Отсюда выходит руда. Куда она денется дальше — забота листа 2.</p></li>
+    </ol>
+    <div class="cue good" data-k="done"><h3>Лист 1: собрано</h3><p>Лампы горят, шнеки крутятся. Сильнее всех удивлён инженерный отдел.</p></div>
+  </div>
+
+  <div class="caption" id="cap-dig">
+    <img class="fig" loading="lazy" src="../fig-section.webp" width="900" height="648" alt="Разрез А-А: спаренные шнеки бурят низкополигональные пласты породы">
+    <p class="count">Разрез А-А <i></i> глубина <b data-n>0</b> м</p>
+    <div class="cue" data-from="0"><h3>Теперь загляните под чертёж</h3><p>Листайте дальше. Бур идёт ровно с той скоростью, с какой движется ваш палец.</p></div>
+    <div class="cue" data-from="0.2"><h3>Пепел</h3><p>Планета давно выключена. Это пыль на полке.</p></div>
+    <div class="cue" data-from="0.32"><h3>Базальт</h3><p>Твёрдый, серый и всё принимает на свой счёт. Долота на него рассчитаны. В основном.</p></div>
+    <div class="cue" data-from="0.42"><h3>Ржавая прослойка</h3><p>Когда-то было железом. Потом познакомилось с погодой.</p></div>
+    <div class="cue" data-from="0.5"><h3>Опять базальт</h3><p>Геологический отдел настаивает, что фиолетовый — это совсем другое. Бурим так же.</p></div>
+    <div class="cue good" data-from="0.72"><h3>Железная руда</h3><p>Цвета ржавчины, тяжёлая и ровно там, где обещала разведка. Всё когда-то случается впервые.</p></div>
+  </div>
+
+  <div class="caption" id="cap-ore">
+    <p class="count">Путь руды</p>
+    <div class="cue" data-from="0"><h3>Следуйте за этим камнем</h3><p>Вверх по спаренным шнекам. Пятьдесят метров, лестницы нет.</p></div>
+    <div class="cue" data-from="0.27"><h3>Через площадку, вниз по жёлобу</h3><p>Эту часть гравитация делает бесплатно. В счёт всё равно включаем.</p></div>
+    <div class="cue" data-from="0.52"><h3>На ленту</h3><p>Ленту достраивают прямо перед камнем. В плановом отделе это называют бережливым производством.</p></div>
+    <div class="cue" data-from="0.84"><h3>Следующая остановка: лист 2</h3><p>Камень прибыл. Плавильня — нет.</p></div>
+  </div>
+
+  <div class="caption" id="cap-smelter">
+    <img class="fig" loading="lazy" src="../fig-smelter.webp" width="900" height="648" alt="Плавильня в работе: печь под кирпичной крышей с раскалённой пастью, руда подъезжает по ленте">
+    <p class="count">Лист 2 <i></i> установлено <b data-n>0</b> из 7</p>
+    <div class="cue" data-k="intro"><h3>Плавильня в плоской упаковке</h3><p>Нажмите на деталь, чтобы прикрутить её. Сначала тяжёлое. Руда ждёт, но мы вас не торопим.</p></div>
+    <ol class="parts">
+      <li class="cue" data-k="base"><h3>Подовая плита</h3><p>На ней стоит всё остальное. Она отлично справляется с тем, что на ней стоят.</p></li>
+      <li class="cue" data-k="body"><h3>Корпус печи</h3><p>Снаружи сланец, внутри огонь, спереди пасть. С рук не кормить.</p></li>
+      <li class="cue" data-k="bin"><h3>Рудный бункер и толкатель</h3><p>Бункер держит руду. Толкатель объясняет руде, куда ей идти.</p></li>
+      <li class="cue" data-k="hood"><h3>Свод</h3><p>Кирпичная крыша. Жар держит внутри, а мнение погоды — снаружи.</p></li>
+      <li class="cue" data-k="chimney"><h3>Дымоход и трубы</h3><p>Что улетает вверх — уже не наш отдел.</p></li>
+      <li class="cue" data-k="portin"><h3>Входной порт</h3><p>Сюда входит руда. Ставится с той стороны, куда смотрит лента.</p></li>
+      <li class="cue" data-k="portout"><h3>Выходной порт</h3><p>Отсюда выходят слитки. То, что порты путают местами, — известная проблема.</p></li>
+    </ol>
+    <div class="cue bad" data-k="nope"><h3>Рано</h3><p>Под неё сначала нужно что-то поставить. С гравитацией тут строго.</p></div>
+    <div class="cue" data-k="auto"><h3>Ладно, мы сами</h3><p>Включена автосборка. Мы видели, как вы листаете.</p></div>
+    <div class="cue good" data-k="done"><h3>Лист 2: разожжено</h3><p>На входе руда, на выходе слитки, между ними 1100 градусов убеждения.</p></div>
+    <button class="skip" type="button" id="skip-smelter">Соберите сами</button>
+  </div>
+
+  <div class="caption" id="cap-ingot">
+    <p class="count">Путь слитка</p>
+    <div class="cue" data-from="0"><h3>Один слиток, ещё светится</h3><p>Остынет по дороге. Пожалуйста, не лижите слиток.</p></div>
+    <div class="cue" data-from="0.7"><h3>Следующая остановка: лист 3</h3><p>Пресс. Тот, который громкий.</p></div>
+  </div>
+
+  <div class="caption" id="cap-press">
+    <img class="fig" loading="lazy" src="../fig-press.webp" width="900" height="648" alt="Конструктор в сборе: портальный пресс над столом с матрицей">
+    <p class="count">Лист 3 <i></i> отштамповано <b data-n>0</b> из 9</p>
+    <div class="cue" data-k="intro"><h3>Конструктор. Требуется штамповка</h3><p>Детали висят над посадочным местом. Жмите кнопку, и очередная опустится. Со всей силы.</p></div>
+    <ol class="parts">
+      <li class="cue" data-k="slab"><h3>Опорная плита</h3><p>Примет на себя каждый удар, который нанесёт этот станок. Начиная прямо сейчас.</p></li>
+      <li class="cue" data-k="hull"><h3>Корпус и кожухи</h3><p>Не пускают пальцы к роликам. От пальцев поступали жалобы.</p></li>
+      <li class="cue" data-k="table"><h3>Стол с матрицей и ролики</h3><p>Здесь слиток лежит и думает о том, что его ждёт.</p></li>
+      <li class="cue" data-k="frames"><h3>Боковые рамы</h3><p>Их две, потому что одна рама называется столбом.</p></li>
+      <li class="cue" data-k="bridge"><h3>Траверса и цилиндр</h3><p>Самая тяжёлая часть. Ставится, разумеется, наверх.</p></li>
+      <li class="cue" data-k="ram"><h3>Ползун</h3><p>Два метра хода и никаких сомнений.</p></li>
+      <li class="cue" data-k="hydraulics"><h3>Гидравлика</h3><p>Бак, два шланга и всё давление, какое есть.</p></li>
+      <li class="cue" data-k="arm"><h3>Рука-манипулятор</h3><p>Руководит. Поднять что-нибудь её не просили ни разу.</p></li>
+      <li class="cue" data-k="ports"><h3>Порты и отделка</h3><p>Латунные накладки. Мы же не звери.</p></li>
+    </ol>
+    <div class="cue good" data-k="built"><h3>Лист 3: собрано</h3><p>Теперь за работу. Один удар — одна пластина.</p></div>
+    <div class="cue" data-k="plate"><h3>Пластина <span data-plates>1</span></h3><p>Плоская, квадратная, чуть тёплая. Планете нужно ещё несколько.</p></div>
+    <div class="cue bad" data-k="air"><h3>Лязг</h3><p>На матрице пусто. Слиток ещё в пути.</p></div>
+    <div class="cue good" data-k="auto"><h3>Пресс освоился</h3><p>Теперь он работает сам. Вы свободны. Листайте дальше.</p></div>
+    <button class="stamp" type="button" id="stamp" style="--n:5"><span>Удар</span></button>
+  </div>
+
+  <div class="caption" id="cap-deliver">
+    <img class="fig" loading="lazy" src="../fig-line.webp" width="900" height="648" alt="Вся линия: бур, плавильня, конструктор и капсула Депо, соединённые лентами">
+    <p class="count">Заказ 001 <i></i> доставка</p>
+    <div class="cue" data-from="0"><h3>Пластины, на выход</h3><p>Последняя лента. Ведёт к единственному зданию, которое нам не пришлось собирать.</p></div>
+    <div class="cue" data-from="0.3"><h3>Депо</h3><p>Капсула, в которой мы приземлились. Сюда попадает всё, что выпускает линия.</p></div>
+    <div class="cue good" data-from="0.54"><h3>Вся линия</h3><p>Одна дыра, три станка, три ленты. Вы собрали это одним пальцем.</p></div>
+  </div>
+</div>
+
+<section id="end">
+  <div class="endwrap">
+    <p class="eyebrow">Заказ 001 <i></i> Статус</p>
+    <h2>Первые пластины сданы.<br>Осталась одна планета.</h2>
+    <p class="lede">Это были три станка. Чтобы перезапустить планету, нужна целая фабрика, а фабрика — это игра.</p>
+    <p class="tally" aria-live="off">Пластин в Депо на данный момент: <b data-delivered>0</b>. Недостаёт ещё примерно одной планеты.</p>
+    <div class="game">
+      <img src="../assets/icon-192.webp" width="96" height="96" alt="Иконка Coreward: низкополигональная планета в разрезе, видно светящееся ядро">
+      <div>
+        <h3>Coreward: Planet Factory</h3>
+        <p>3D-игра про строительство фабрики для iPhone и Mac. Высадитесь на мёртвую планету, расставьте вручную буры, плавильни и ленты и запустите её Ядро через пять контуров: тепло, вода, ветер, свет и жизнь.</p>
+        <a class="cta" href="https://apps.apple.com/us/app/id6831380137?pt=129521315&ct=home">Загрузите в App Store</a>
+      </div>
+    </div>
+    <ul class="facts">
+      <li><b>Начать можно бесплатно.</b> Полная игра — $4.99, один раз, для iPhone и Mac.</li>
+      <li><b>Без рекламы и аккаунта.</b> Работает офлайн.</li>
+      <li><b>Врагов нет.</b> На ваши ленты никто не нападает. Единственный противник — простаивающий станок.</li>
+      <li><b>Только в App Store США.</b></li>
+    </ul>
+    <footer>
+      <nav id="guides" aria-label="Guides">
+        <span>Подборки от автора Coreward — и в них об этом прямо сказано:</span>
+        <a href="games-like-factorio-iphone/">Игры, похожие на Factorio, для iPhone и iPad</a>
+        <a href="factory-games-mac/">Игры про заводы и фабрики на Mac</a>
+        <a href="games-like-builderment/">Игры, похожие на Builderment, для iPhone и iPad</a>
+      </nav>
+      <div id="support">
+        <p>Вопросы, ошибки и пожелания: оставьте отзыв на <a href="https://apps.apple.com/us/app/id6831380137?pt=129521315&ct=home">странице игры в App Store</a>. <a href="privacy.html">Политика конфиденциальности</a></p>
+        <form class="contact" id="contact" method="post" action="https://script.google.com/macros/s/AKfycbyHd8hbezXTpCHKgj5dipKZfhAqSnh6BpU_ePuBpRnAivzGVJU7WrgclCxkdq46ZoZp/exec" novalidate>
+  <p class="eyebrow">Или напишите нам здесь</p>
+  <label for="c-message">Сообщение</label>
+  <textarea id="c-message" name="message" rows="4" maxlength="2000" required aria-describedby="c-state"></textarea>
+  <label for="c-email">Email для ответа <em>необязательно</em></label>
+  <input id="c-email" name="email" type="email" inputmode="email" autocomplete="email" maxlength="120">
+  <label for="c-name">Имя <em>необязательно</em></label>
+  <input id="c-name" name="name" type="text" autocomplete="name" maxlength="80">
+  <div class="trap" aria-hidden="true"><label for="c-website">Оставьте это поле пустым</label><input id="c-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+  <button type="submit">Отправить</button>
+  <p class="state" id="c-state" role="status" aria-live="polite"></p>
+</form>
+
+      </div>
+      <p>Coreward Planet Rescue Co. — не настоящая компания. Станки — из игры. Тоннаж взят с потолка. Сайт не использует ни cookie, ни трекеры.</p>
+    </footer>
+  </div>
+</section>
+
+</main>
+<script type="application/json" id="l10n">{"lang":"ru","cjk":false,"js.fit":"Установить деталь {n}","js.c_empty":"Сообщение пустое. Вот это мы починить не сможем.","js.c_bademail":"Адрес для ответа не похож на email. Исправьте его или оставьте поле пустым.","js.c_sending":"Отправляем.","js.c_sent":"Отправлено. Спасибо.","js.c_failed":"Не отправилось. Попробуйте ещё раз через минуту или оставьте отзыв на странице игры в App Store.","sheet.title":"НАЗВАНИЕ","sheet.sheet":"ЛИСТ","sheet.n_of":"{n} ИЗ 3","sheet.scale":"МАСШТАБ","sheet.job":"ЗАКАЗ 001  МЁРТВАЯ ПЛАНЕТА","sheet.drawn":"ЧЕРТИЛ","sheet.checked":"ПРОВЕРЕНО","sheet.notes":"ПРИМЕЧАНИЯ","sheet.drawn_by":"У. СТАЛЫЙ","sheet.m1":"Бур 3 ур.","sheet.m2":"Плавильня","sheet.m3":"Конструктор","sheet.s1.scale":"1:1 (БОЛЬШОЙ ЛИСТ)","sheet.s1.checked":"ЕЩЁ НЕТ","sheet.s2.checked":"ПОКА ТЁПЛОЕ","sheet.s3.checked":"НА СЛУХ","sheet.s1.n1":"ВСЕ РАЗМЕРЫ В МЕТРАХ.","sheet.s1.n2":"РАЗМЕРЫ С ЧЕРТЕЖА НЕ СНИМАТЬ.","sheet.s1.n3":"ЕСЛИ ГУДИТ — ВЫКЛЮЧИТЬ.","sheet.s2.n1":"СНАЧАЛА ТЯЖЁЛОЕ.","sheet.s2.n2":"РУДУ ПОДАВАТЬ СО СТОРОНЫ ТОЛКАТЕЛЯ.","sheet.s2.n3":"СЛИТОК НЕ ЛИЗАТЬ.","sheet.s3.n1":"ДЕТАЛИ СТАВИТЬ СВЕРХУ. РЕШИТЕЛЬНО.","sheet.s3.n2":"ОДИН УДАР — ОДНА ПЛАСТИНА.","sheet.s3.n3":"РУКИ НА МАТРИЦУ НЕ КЛАСТЬ.","sheet.bore":"СКВАЖИНА Ø3.30","sheet.section":"РАЗРЕЗ А-А: СМ. ПОД ЛИСТОМ","sheet.ore_flow":"РУДА >>","sheet.ore_in":"ВХОД РУДЫ","sheet.ingot_out":"ВЫХОД СЛИТКА","sheet.ingot_in":"ВХОД СЛИТКА","sheet.plate_out":"ВЫХОД ПЛАСТИН","sheet.metre":"м"}</script>
+</body>
+</html>
